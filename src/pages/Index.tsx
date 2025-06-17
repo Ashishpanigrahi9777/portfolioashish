@@ -10,6 +10,7 @@ import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
 import FloatingElements from '@/components/FloatingElements';
 import WaterRipple from '@/components/WaterRipple';
+import DynamicBackground from '@/components/DynamicBackground';
 
 const Index = () => {
   const [currentSection, setCurrentSection] = useState('home');
@@ -17,7 +18,7 @@ const Index = () => {
   useEffect(() => {
     const handleScroll = () => {
       const sections = ['home', 'about', 'skills', 'projects', 'experience', 'contact'];
-      const scrollPosition = window.scrollY + 100;
+      const scrollPosition = window.scrollY + 200;
 
       for (const section of sections) {
         const element = document.getElementById(section);
@@ -36,26 +37,28 @@ const Index = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900/20 to-slate-900 relative overflow-hidden">
+    <div className="min-h-screen relative overflow-hidden">
+      <DynamicBackground currentSection={currentSection} />
       <WaterRipple />
       <FloatingElements />
       <Header currentSection={currentSection} />
-      <div id="home">
+      
+      <div id="home" className="section-transition">
         <HeroSection />
       </div>
-      <div id="about">
+      <div id="about" className="section-transition">
         <AboutSection />
       </div>
-      <div id="skills">
+      <div id="skills" className="section-transition">
         <SkillsSection />
       </div>
-      <div id="projects">
+      <div id="projects" className="section-transition">
         <ProjectsSection />
       </div>
-      <div id="experience">
+      <div id="experience" className="section-transition">
         <ExperienceSection />
       </div>
-      <div id="contact">
+      <div id="contact" className="section-transition">
         <ContactSection />
       </div>
       <Footer />
