@@ -82,15 +82,6 @@ const WaterRipple = () => {
       lastMousePos.current = { x: e.clientX, y: e.clientY };
     };
 
-    const handleClick = (e: MouseEvent) => {
-      // Create multiple ripples on click with different timings
-      for (let i = 0; i < 5; i++) {
-        setTimeout(() => {
-          const offset = (Math.random() - 0.5) * 40;
-          addRipple(e.clientX + offset, e.clientY + offset, 1.5);
-        }, i * 80);
-      }
-    };
 
     // Enhanced animation with better water effects
     const animate = () => {
@@ -181,13 +172,11 @@ const WaterRipple = () => {
     const ambientInterval = setInterval(createAmbientRipples, 100);
 
     window.addEventListener('mousemove', handleMouseMove);
-    window.addEventListener('click', handleClick);
     animate();
 
     return () => {
       window.removeEventListener('resize', resizeCanvas);
       window.removeEventListener('mousemove', handleMouseMove);
-      window.removeEventListener('click', handleClick);
       clearInterval(ambientInterval);
       if (animationRef.current) {
         cancelAnimationFrame(animationRef.current);
