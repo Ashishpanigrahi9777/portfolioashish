@@ -37,30 +37,31 @@ const Index = () => {
   }, []);
 
   return (
-    <div className="min-h-screen relative overflow-hidden">
+    <div className="min-h-screen relative overflow-hidden flex flex-col items-center justify-center">
       <DynamicBackground currentSection={currentSection} />
       <WaterRipple />
       <FloatingElements />
       <Header currentSection={currentSection} />
-      
-      <div id="home" className="section-transition">
-        <HeroSection />
-      </div>
-      <div id="about" className="section-transition">
-        <AboutSection />
-      </div>
-      <div id="skills" className="section-transition">
-        <SkillsSection />
-      </div>
-      <div id="projects" className="section-transition">
-        <ProjectsSection />
-      </div>
-      <div id="experience" className="section-transition">
-        <ExperienceSection />
-      </div>
-      <div id="contact" className="section-transition">
-        <ContactSection />
-      </div>
+      <main className="w-full flex flex-col items-center justify-center">
+        <div id="home" className="section-transition w-full flex justify-center">
+          <HeroSection />
+        </div>
+        <div id="about" className="section-transition w-full flex justify-center">
+          <AboutSection />
+        </div>
+        <div id="skills" className="section-transition w-full flex justify-center">
+          <SkillsSection />
+        </div>
+        <div id="projects" className="section-transition w-full flex justify-center">
+          <ProjectsSection />
+        </div>
+        <div id="experience" className="section-transition w-full flex justify-center">
+          <ExperienceSection />
+        </div>
+        <div id="contact" className="section-transition w-full flex justify-center">
+          <ContactSection />
+        </div>
+      </main>
       <Footer />
     </div>
   );
