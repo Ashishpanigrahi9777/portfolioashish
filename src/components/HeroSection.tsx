@@ -1,6 +1,6 @@
 
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Download, Github, Linkedin, Mail } from 'lucide-react';
+import { ArrowRight, Github, Linkedin, Mail } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 const HeroSection = () => {
@@ -50,7 +50,7 @@ const HeroSection = () => {
           </p>
           
           {/* Animated CTA Buttons */}
-          <div className={`flex flex-col sm:flex-row items-center justify-center gap-4 mb-16 transition-all duration-1000 delay-700 ${
+          <div className={`flex items-center justify-center mb-16 transition-all duration-1000 delay-700 ${
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
           }`}>
             <Button 
@@ -60,15 +60,6 @@ const HeroSection = () => {
             >
               View My Work
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </Button>
-            <Button 
-              size="lg" 
-              variant="ghost" 
-              className="text-white hover:bg-white/10 text-lg px-8 py-4 h-auto group border border-white/20 hover:border-white/40 transition-all duration-300"
-              onClick={() => window.open('/resume.pdf', '_blank')}
-            >
-              <Download className="mr-2 w-5 h-5 group-hover:animate-bounce" />
-              Download Resume
             </Button>
           </div>
           

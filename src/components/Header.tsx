@@ -1,7 +1,7 @@
 
 import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
-import { Menu, X, Download } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 interface HeaderProps {
   currentSection: string;
@@ -76,14 +76,6 @@ const Header = ({ currentSection }: HeaderProps) => {
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center space-x-4">
             <Button 
-              variant="ghost" 
-              className="text-gray-300 hover:text-white hover:bg-white/10"
-              onClick={() => window.open('/resume.pdf', '_blank')}
-            >
-              <Download className="w-4 h-4 mr-2" />
-              Resume
-            </Button>
-            <Button 
               className="bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 transform hover:scale-105 transition-all duration-300"
               onClick={() => scrollToSection('contact')}
             >
@@ -118,14 +110,6 @@ const Header = ({ currentSection }: HeaderProps) => {
               </button>
             ))}
             <div className="flex flex-col space-y-2 pt-4">
-              <Button 
-                variant="ghost" 
-                className="text-gray-300 hover:text-white hover:bg-white/10"
-                onClick={() => window.open('/resume.pdf', '_blank')}
-              >
-                <Download className="w-4 h-4 mr-2" />
-                Download Resume
-              </Button>
               <Button 
                 className="bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700"
                 onClick={() => scrollToSection('contact')}
