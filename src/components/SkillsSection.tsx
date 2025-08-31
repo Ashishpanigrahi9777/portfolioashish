@@ -36,7 +36,7 @@ const SkillsSection = () => {
       title: "Backend",
       skills: [
         { name: "Node.js", level: 85 },
-        { name: "Python", level: 80 },
+        { name: "Java", level: 70 },
         { name: "PostgreSQL", level: 82 },
         { name: "MongoDB", level: 78 }
       ]
@@ -111,7 +111,7 @@ const SkillsSection = () => {
           <div className={`mt-16 flex flex-wrap justify-center gap-4 transition-all duration-1000 delay-1000 ${
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
           }`}>
-            {["JavaScript", "React", "Node.js", "TypeScript", "Python", "MongoDB", "AWS", "Docker"].map((tech, index) => (
+            {["JavaScript", "React", "Node.js", "TypeScript", "Java", "MongoDB", "AWS", "Docker"].map((tech, index) => (
               <div
                 key={tech}
                 className={`px-6 py-3 bg-white/5 border border-white/10 rounded-full text-gray-300 hover:text-white hover:bg-white/10 hover:border-white/30 transition-all duration-300 hover:scale-110 cursor-default ${

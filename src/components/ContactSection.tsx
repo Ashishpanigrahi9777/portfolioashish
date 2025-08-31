@@ -48,19 +48,19 @@ const ContactSection = () => {
     {
       icon: Mail,
       title: "Email",
-      details: "your.email@example.com",
-      link: "mailto:your.email@example.com"
+      details: "panigrahiashish148@gmail.com",
+      link: "mailto:panigrahiashish148@gmail.com"
     },
     {
       icon: Phone,
       title: "Phone",
-      details: "+1 (555) 123-4567",
-      link: "tel:+15551234567"
+      details: "+91 9040702854",
+      link: "tel:+919040702854"
     },
     {
       icon: MapPin,
       title: "Location",
-      details: "San Francisco, CA",
+      details: "Bhubaneswar, Odisha, India",
       link: "#"
     }
   ];

@@ -1,7 +1,7 @@
 
 import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Linkedin, Mail } from 'lucide-react';
 
 interface HeaderProps {
   currentSection: string;
@@ -50,9 +50,21 @@ const Header = ({ currentSection }: HeaderProps) => {
             onClick={() => scrollToSection('home')}
           >
             <div className="w-10 h-10 bg-gradient-to-r from-blue-500 to-purple-600 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-              <span className="text-white font-bold text-lg">P</span>
+              <span className="text-white font-bold text-lg">A</span>
             </div>
-            <span className="text-xl font-semibold text-white group-hover:text-blue-300 transition-colors">Portfolio</span>
+            <span className="text-xl font-semibold text-white group-hover:text-blue-300 transition-colors px-3 py-1 rounded-lg bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 bg-clip-text text-transparent border border-white/20 shadow-lg">
+              <span className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 px-3 py-1 rounded-lg text-white shadow-md">ASHISH PANIGRAHI</span>
+            </span>
+            <div className="flex items-center space-x-2 ml-4">
+              <a href="https://linkedin.com/in/ashish-panigrahi-b749b5272" target="_blank" rel="noopener noreferrer"
+                 className="w-8 h-8 bg-white/5 border border-white/10 rounded-full flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/10 hover:border-white/30 transition-all duration-300 hover:scale-110">
+                <Linkedin size={16} />
+              </a>
+              <a href="mailto:panigrahiashish148@gmail.com"
+                 className="w-8 h-8 bg-white/5 border border-white/10 rounded-full flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/10 hover:border-white/30 transition-all duration-300 hover:scale-110">
+                <Mail size={16} />
+              </a>
+            </div>
           </div>
           
           {/* Desktop Navigation */}

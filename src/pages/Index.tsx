@@ -42,23 +42,23 @@ const Index = () => {
       <WaterRipple />
       <FloatingElements />
       <Header currentSection={currentSection} />
-      <main className="w-full flex flex-col items-center justify-center">
-        <div id="home" className="section-transition w-full flex justify-center">
+      <main className="w-full flex flex-col items-center justify-center px-4">
+        <div id="home" className="section-transition w-full max-w-screen-lg mx-auto flex justify-center">
           <HeroSection />
         </div>
-        <div id="about" className="section-transition w-full flex justify-center">
+        <div id="about" className="w-full flex flex-col items-center justify-center px-4" >
           <AboutSection />
         </div>
-        <div id="skills" className="section-transition w-full flex justify-center">
+        <div id="skills" className="w-full flex flex-col items-center justify-center px-4" >
           <SkillsSection />
         </div>
-        <div id="projects" className="section-transition w-full flex justify-center">
+        <div id="projects" className="w-full flex flex-col items-center justify-center px-4">
           <ProjectsSection />
         </div>
-        <div id="experience" className="section-transition w-full flex justify-center">
+        <div id="experience" className="w-full flex flex-col items-center justify-center px-4">
           <ExperienceSection />
         </div>
-        <div id="contact" className="section-transition w-full flex justify-center">
+        <div id="contact" className="w-full flex flex-col items-center justify-center px-4">
           <ContactSection />
         </div>
       </main>

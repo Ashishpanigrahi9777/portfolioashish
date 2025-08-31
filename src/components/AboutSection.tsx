@@ -48,9 +48,9 @@ const AboutSection = () => {
   ];
 
   return (
-    <section ref={sectionRef} className="py-24 relative">
-      <div className="container mx-auto px-4">
-        <div className="max-w-6xl mx-auto">
+  <section ref={sectionRef} className="py-24 relative w-full flex justify-center items-center">
+      <div className="container mx-auto px-4 w-full flex justify-center">
+        <div className="max-w-4xl w-full flex flex-col items-center justify-center mx-auto">
           {/* Section Header */}
           <div className={`text-center mb-16 transition-all duration-1000 ${
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
@@ -59,16 +59,17 @@ const AboutSection = () => {
               About <span className="gradient-text">Me</span>
             </h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-              Passionate full-stack developer with 3+ years of experience creating 
-              innovative web solutions that drive business growth and user engagement.
+              Beginner MERN Stack Developer eager to learn and build modern web applications, 
+              with a strong interest in creating user-friendly and efficient solutions.
+
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center w-full justify-center mx-auto">
             {/* Left Column - Text Content */}
             <div className={`space-y-6 transition-all duration-1000 delay-300 ${
               isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-            }`}>
+            } w-full flex flex-col items-center justify-center mx-auto`}>
               <div className="space-y-4">
                 <h3 className="text-2xl font-semibold text-white">
                   Turning Ideas Into Reality
@@ -86,13 +87,13 @@ const AboutSection = () => {
               </div>
               
               {/* Stats */}
-              <div className="grid grid-cols-2 gap-6 pt-6">
+              <div className="grid grid-cols-2 gap-6 pt-6 w-full mx-auto">
                 <div className="text-center">
-                  <div className="text-3xl font-bold gradient-text">50+</div>
+                  <div className="text-3xl font-bold gradient-text">3+</div>
                   <div className="text-gray-400">Projects Completed</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-3xl font-bold gradient-text">3+</div>
+                  <div className="text-3xl font-bold gradient-text">1+</div>
                   <div className="text-gray-400">Years Experience</div>
                 </div>
               </div>
@@ -101,7 +102,7 @@ const AboutSection = () => {
             {/* Right Column - Feature Cards */}
             <div className={`grid grid-cols-1 sm:grid-cols-2 gap-6 transition-all duration-1000 delay-500 ${
               isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-            }`}>
+            } w-full justify-center mx-auto`}>
               {features.map((feature, index) => (
                 <Card 
                   key={feature.title}

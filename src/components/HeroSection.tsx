@@ -36,8 +36,9 @@ const HeroSection = () => {
             <h1 className="text-5xl md:text-7xl font-bold mb-6">
               <span className="block text-white">Hello, I'm</span>
               <span className="block gradient-text animate-gradient-shift bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 bg-300% text-transparent bg-clip-text">
-                Your Developer
+                Ashish Panigrahi
               </span>
+              <span className="block text-lg md:text-2xl text-gray-300 mt-2">Your Developer</span>
             </h1>
           </div>
           
@@ -67,15 +68,15 @@ const HeroSection = () => {
           <div className={`flex items-center justify-center space-x-6 mb-12 transition-all duration-1000 delay-900 ${
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
           }`}>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" 
+            <a href="https://github.com/Ashishpanigrahi9777" target="_blank" rel="noopener noreferrer" 
                className="w-12 h-12 bg-white/5 border border-white/10 rounded-full flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/10 hover:border-white/30 transition-all duration-300 hover:scale-110">
               <Github size={20} />
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+            <a href="https://linkedin.com/in/ashish-panigrahi-b749b5272" target="_blank" rel="noopener noreferrer"
                className="w-12 h-12 bg-white/5 border border-white/10 rounded-full flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/10 hover:border-white/30 transition-all duration-300 hover:scale-110">
               <Linkedin size={20} />
             </a>
-            <a href="mailto:your.email@example.com"
+            <a href="mailto:panigrahiashish148@gmail.com"
                className="w-12 h-12 bg-white/5 border border-white/10 rounded-full flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/10 hover:border-white/30 transition-all duration-300 hover:scale-110">
               <Mail size={20} />
             </a>
